@@ -1,0 +1,1 @@
+Quando for colocar um script lembra de criar uma pasta com um nome que descreva oque ele faz da melhor forma possível, se o script tiver ramificações, criar uma pasta para cada ramificação.
